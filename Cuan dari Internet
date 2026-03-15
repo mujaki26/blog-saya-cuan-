@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Penghasilan Internet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Blog Penghasilan Online</h1>
+<p>Belajar menghasilkan uang dari internet</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="artikel1.html">Artikel</a>
+</nav>
+
+<div class="container">
+
+<div class="ads">
+Tempat Iklan Google AdSense
+</div>
+
+<h2>Artikel Terbaru</h2>
+
+<ul>
+<li><a href="artikel1.html">Cara Menghasilkan Uang dari Internet</a></li>
+<li><a href="artikel2.html">5 Pekerjaan Online Tanpa Modal</a></li>
+</ul>
+
+</div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cara Menghasilkan Uang Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Cara Menghasilkan Uang dari Internet</h1>
+
+<p>Banyak orang mendapatkan penghasilan dari internet melalui blogging, freelancing, dan membuat konten.</p>
+
+<div class="ads">
+Tempat Iklan
+</div>
+
+<p>Dengan membuat website yang memiliki banyak artikel, peluang mendapatkan uang dari iklan menjadi lebih besar.</p>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Blog Penghasilan Internet</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f4f4f4;
+margin:0;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.container{
+width:90%;
+max-width:900px;
+margin:auto;
+background:white;
+padding:20px;
+margin-top:20px;
+}
+
+a{
+display:block;
+padding:8px;
+text-decoration:none;
+color:#0066cc;
+}
+
+.ads{
+background:#eee;
+padding:20px;
+text-align:center;
+margin:20px 0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Blog Cara Menghasilkan Uang Online</h1>
+<p>Tips kerja online dari internet</p>
+</header>
+
+<div class="container">
+
+<div class="ads">
+Tempat Iklan Google AdSense
+</div>
+
+<h2>100 Artikel Tentang Penghasilan Online</h2>
+
+<div id="artikel"></div>
+
+</div>
+
+<script>
+
+let daftar = [
+"Cara Menghasilkan Uang dari Internet",
+"Cara Menghasilkan Uang dari HP",
+"Kerja Online Tanpa Modal",
+"Aplikasi Penghasil Uang Terbaik",
+"Cara Mendapatkan Uang dari Blog",
+"Cara Menjadi Freelancer Online",
+"Cara Menghasilkan Uang dari YouTube",
+"Cara Menghasilkan Uang dari TikTok",
+"Cara Menghasilkan Uang dari Website",
+"Cara Mendapatkan Uang dari Internet Gratis"
+];
+
+for(let i=1;i<=100;i++){
+
+let judul = daftar[i % daftar.length] + " " + i;
+
+document.getElementById("artikel").innerHTML +=
+`<a href="artikel.html?id=${i}">${judul}</a>`;
+
+}
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Artikel Penghasilan Online</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+margin:0;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:20px;
+margin-top:20px;
+}
+
+.ads{
+background:#eee;
+padding:20px;
+text-align:center;
+margin:20px 0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 id="judul"></h1>
+
+<div class="ads">
+Tempat Iklan Google AdSense
+</div>
+
+<p>
+Banyak orang sekarang mencari penghasilan melalui internet. 
+Beberapa cara populer adalah membuat blog, menjadi freelancer,
+membuat konten video, atau menjual produk secara online.
+</p>
+
+<p>
+Dengan belajar teknologi dan internet, siapa saja bisa mendapatkan
+uang dari rumah menggunakan laptop atau HP.
+</p>
+
+</div>
+
+<script>
+
+let url = new URLSearchParams(window.location.search);
+let id = url.get("id");
+
+let judul = "Cara Menghasilkan Uang dari Internet " + id;
+
+document.getElementById("judul").innerText = judul;
+
+document.title = judul;
+
+</script>
+
+</body>
+</html>
